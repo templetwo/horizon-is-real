@@ -33,6 +33,9 @@ picks up from there.
   Kinetics of Causal-Entropic Forcing: A Pre-Registered Signature,
   Audited and Dissolved by Matched-Estimator Control* (Anthony J.
   Vasquez Sr., The Temple of Two, July 2026).
+- [`practice/`](practice/) — a printable, coin-randomized card
+  instrument for tracking horizon effects in ordinary life, the
+  first-person anchor for Cluster D (the normative echo).
 
 ## The rails
 

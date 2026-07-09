@@ -1,0 +1,384 @@
+<title>Horizon Cards</title>
+<style>
+  :root {
+    --paper: #eef0eb;
+    --card: #ffffff;
+    --ink: #24271f;
+    --ink-soft: #5b5f52;
+    --near: #a23e2e;
+    --far: #33546b;
+    --line: #b9bbb2;
+    --line-strong: #8d8f83;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #181a17;
+      --card: #1f211c;
+      --ink: #e9e9e2;
+      --ink-soft: #a8ab9e;
+      --near: #d9694f;
+      --far: #7ea3bd;
+      --line: #40433a;
+      --line-strong: #5a5d51;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #181a17;
+    --card: #1f211c;
+    --ink: #e9e9e2;
+    --ink-soft: #a8ab9e;
+    --near: #d9694f;
+    --far: #7ea3bd;
+    --line: #40433a;
+    --line-strong: #5a5d51;
+  }
+  :root[data-theme="light"] {
+    --paper: #eef0eb;
+    --card: #ffffff;
+    --ink: #24271f;
+    --ink-soft: #5b5f52;
+    --near: #a23e2e;
+    --far: #33546b;
+    --line: #b9bbb2;
+    --line-strong: #8d8f83;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: ui-serif, Georgia, "Iowan Old Style", "Times New Roman", serif;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .mono {
+    font-family: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+  }
+
+  /* ---------- on-screen chrome (hidden on print) ---------- */
+
+  .intro {
+    max-width: 640px;
+    margin: 0 auto;
+    padding: 2.5rem 1.5rem 1.5rem;
+  }
+  .intro .eyebrow {
+    font-family: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin: 0 0 0.6rem;
+  }
+  .intro h1 {
+    font-size: 1.7rem;
+    line-height: 1.25;
+    text-wrap: balance;
+    margin: 0 0 0.75rem;
+    font-weight: 600;
+  }
+  .intro p {
+    font-size: 0.98rem;
+    line-height: 1.6;
+    color: var(--ink-soft);
+    margin: 0 0 0.9rem;
+    max-width: 60ch;
+  }
+  .intro ol {
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--ink-soft);
+    padding-left: 1.2rem;
+    max-width: 58ch;
+  }
+  .print-btn {
+    font-family: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+    font-size: 0.82rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    background: var(--ink);
+    color: var(--paper);
+    border: none;
+    padding: 0.75rem 1.4rem;
+    cursor: pointer;
+    margin-top: 0.4rem;
+  }
+  .print-btn:focus-visible {
+    outline: 2px solid var(--far);
+    outline-offset: 2px;
+  }
+  .print-btn:hover { opacity: 0.88; }
+
+  .sheet-shell {
+    padding: 0 1.5rem 3rem;
+    display: flex;
+    justify-content: center;
+  }
+
+  /* ---------- the printable sheet ---------- */
+
+  .sheet {
+    width: 7.7in;
+    background: var(--paper);
+    padding: 0.15in 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.2in;
+  }
+
+  .ref-card {
+    position: relative;
+    border: 1.25pt dashed var(--line-strong);
+    background: var(--card);
+    padding: 0.18in 0.26in;
+  }
+  .ref-card .label {
+    font-family: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+    font-size: 8.5pt;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    margin: 0 0 0.1in;
+  }
+  .ref-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.14in 0.4in;
+    margin-bottom: 0.12in;
+  }
+  .ref-field {
+    display: flex;
+    align-items: baseline;
+    gap: 0.08in;
+    font-size: 10pt;
+  }
+  .ref-field .tag { font-weight: 600; white-space: nowrap; }
+  .ref-field.near .tag { color: var(--near); }
+  .ref-field.far .tag { color: var(--far); }
+  .fill {
+    flex: 1;
+    border-bottom: 0.75pt solid var(--line-strong);
+    min-height: 1.1em;
+  }
+  .ref-rule {
+    font-size: 9pt;
+    line-height: 1.5;
+    color: var(--ink-soft);
+    border-top: 0.75pt solid var(--line);
+    padding-top: 0.1in;
+  }
+  .ref-rule strong { color: var(--ink); font-weight: 600; }
+
+  .cards-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.2in;
+  }
+
+  .card {
+    position: relative;
+    border: 1.25pt dashed var(--line-strong);
+    background: var(--card);
+    padding: 0.14in 0.18in 0.16in;
+    break-inside: avoid;
+  }
+
+  .card::before, .card::after,
+  .card .corner-br { content: ""; }
+
+  .corner {
+    position: absolute;
+    width: 7px;
+    height: 7px;
+    pointer-events: none;
+  }
+  .corner.tl { top: -1px; left: -1px; border-top: 1.25pt solid var(--ink); border-left: 1.25pt solid var(--ink); }
+  .corner.br { bottom: -1px; right: -1px; border-bottom: 1.25pt solid var(--ink); border-right: 1.25pt solid var(--ink); }
+
+  .card-section .head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 0.055in;
+  }
+  .card-section .head .name {
+    font-family: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+    font-size: 7.6pt;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+  }
+  .card-section .head .datefield {
+    display: flex;
+    align-items: baseline;
+    gap: 0.05in;
+    font-size: 7.6pt;
+    color: var(--ink-soft);
+  }
+  .card-section .head .datefield .fill { min-width: 0.75in; min-height: 0.9em; }
+
+  .card-row {
+    display: flex;
+    align-items: baseline;
+    gap: 0.06in;
+    font-size: 8.3pt;
+    margin-bottom: 0.05in;
+  }
+  .card-row .rowlabel { color: var(--ink-soft); white-space: nowrap; }
+  .card-row .fill { min-height: 1em; }
+
+  .coin-row {
+    display: flex;
+    align-items: baseline;
+    gap: 0.22in;
+    font-size: 8.3pt;
+    margin-bottom: 0.05in;
+  }
+  .coin-opt { display: inline-flex; align-items: center; gap: 0.045in; font-weight: 600; }
+  .coin-opt .dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    border: 1.1pt solid currentColor;
+    display: inline-block;
+  }
+  .coin-opt.near { color: var(--near); }
+  .coin-opt.far { color: var(--far); }
+
+  .scale-row {
+    display: flex;
+    gap: 0.16in;
+    font-size: 8pt;
+    color: var(--ink-soft);
+  }
+  .scale-row .item { display: flex; align-items: baseline; gap: 0.04in; }
+  .scale-row .fill { min-width: 0.32in; min-height: 1em; }
+
+  .divider {
+    border: none;
+    border-top: 1pt dashed var(--line);
+    margin: 0.09in 0;
+  }
+
+  footer.credit {
+    text-align: center;
+    font-family: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+    font-size: 7.5pt;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    opacity: 0.75;
+    margin-top: 0.02in;
+  }
+
+  @media print {
+    body { background: #ffffff; }
+    .no-print { display: none !important; }
+    .sheet-shell { padding: 0; }
+    .sheet { background: #ffffff; width: auto; }
+    .ref-card, .card { background: #ffffff; }
+    @page { size: letter; margin: 0.4in; }
+  }
+</style>
+
+<div class="intro no-print">
+  <p class="eyebrow">Horizon Experiment — analog edition</p>
+  <h1>Six cards, a coin, and a pocket.</h1>
+  <p>
+    One reference card and six event cards, sized to cut from a single
+    sheet of letter paper. The coin flip is the whole method: it assigns
+    your horizon so the choice can't quietly track how much the event
+    already matters to you.
+  </p>
+  <ol>
+    <li>Print at 100% scale (no "fit to page"), US Letter. On A4, your
+      printer will auto-shrink slightly — that's fine, the cards just
+      come out a touch smaller.</li>
+    <li>Cut along the dashed lines. The small corner brackets mark true
+      corners if a line drifts.</li>
+    <li>Fill the reference card first — write in your two fixed
+      horizons (e.g. "by tomorrow" / "in 3 weeks") once, and don't
+      change them.</li>
+    <li>Keep the event cards in a pocket. When something happens, flip
+      a coin, fill the top half, and set the card aside until its date.</li>
+    <li>Print this page again anytime you need more cards.</li>
+  </ol>
+  <button class="print-btn" onclick="window.print()">Print this sheet</button>
+</div>
+
+<div class="sheet-shell">
+  <div class="sheet">
+
+    <div class="ref-card">
+      <p class="label">Reference card — cut and keep separately</p>
+      <div class="ref-grid">
+        <div class="ref-field near">
+          <span class="tag">Short =</span><span class="fill"></span>
+        </div>
+        <div class="ref-field far">
+          <span class="tag">Long =</span><span class="fill"></span>
+        </div>
+      </div>
+      <p class="ref-rule">
+        Flip a coin for every event. Heads = <strong>Short</strong>, tails =
+        <strong>Long</strong>. The coin decides — not you.
+        After 20&ndash;30 cards, average the Mood / Tension / Settledness
+        shift (check-in minus now) separately for the Short pile and the
+        Long pile, and compare.
+      </p>
+    </div>
+
+    <div class="cards-grid" id="cards"></div>
+
+    <footer class="credit">horizon-is-real &middot; analog tracking card</footer>
+  </div>
+</div>
+
+<script>
+  const cardHTML = `
+    <div class="card">
+      <span class="corner tl"></span><span class="corner br"></span>
+      <div class="card-section">
+        <div class="head">
+          <span class="name mono">Now</span>
+          <span class="datefield">Date <span class="fill"></span></span>
+        </div>
+        <div class="card-row">
+          <span class="rowlabel">What happened —</span>
+          <span class="fill" style="flex:1"></span>
+        </div>
+        <div class="coin-row">
+          <span class="coin-opt near"><span class="dot"></span>Short</span>
+          <span class="coin-opt far"><span class="dot"></span>Long</span>
+        </div>
+        <div class="card-row">
+          <span class="rowlabel">Check back —</span>
+          <span class="fill" style="flex:1"></span>
+        </div>
+        <div class="scale-row">
+          <span class="item">Mood <span class="fill"></span></span>
+          <span class="item">Tension <span class="fill"></span></span>
+          <span class="item mono" style="color:var(--ink-soft)">(1&ndash;5)</span>
+        </div>
+      </div>
+      <hr class="divider" />
+      <div class="card-section">
+        <div class="head">
+          <span class="name mono">Check-in</span>
+          <span class="datefield">Date <span class="fill"></span></span>
+        </div>
+        <div class="card-row">
+          <span class="rowlabel">What happened —</span>
+          <span class="fill" style="flex:1"></span>
+        </div>
+        <div class="scale-row">
+          <span class="item">Mood <span class="fill"></span></span>
+          <span class="item">Tension <span class="fill"></span></span>
+          <span class="item">Settled <span class="fill"></span></span>
+        </div>
+      </div>
+    </div>`;
+  document.getElementById('cards').innerHTML = cardHTML.repeat(6);
+</script>
