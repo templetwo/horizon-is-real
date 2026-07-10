@@ -41,10 +41,10 @@ picks up from there.
   pre-deposit build, byte-identical to the canonical copy in the
   computational repo (`v4/paper/` at commit `97d7725`); the hash
   table and full verification chain live in
-  [`docs/PROVENANCE.md`](docs/PROVENANCE.md). **DOI: pending** — the
-  Zenodo deposit is in sequence, and when it mints, the DOI lands
-  here, in [`CITATION.cff`](CITATION.cff), and in `PROVENANCE.md`,
-  and nothing else in this repo needs to move.
+  [`docs/PROVENANCE.md`](docs/PROVENANCE.md).
+  **DOI: [10.5281/zenodo.21288848](https://doi.org/10.5281/zenodo.21288848)**
+  — minted July 10, 2026; the deposited bytes are md5-verified
+  identical to this repo's `docs/paper.pdf` (see `PROVENANCE.md`).
 - [`practice/`](practice/) — a printable, coin-randomized card
   instrument for tracking horizon effects in ordinary life, the
   first-person anchor for Cluster D (the normative echo).

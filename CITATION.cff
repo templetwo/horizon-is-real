@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: >-
   If you use or discuss this thread, cite the v4 manuscript it is
-  tethered to (see preferred-citation). Its Zenodo DOI is pending —
-  the deposit is in sequence — and this file gains the doi field the
-  day it mints. Verification chain: docs/PROVENANCE.md.
+  tethered to (see preferred-citation), published as DOI
+  10.5281/zenodo.21288848 (2026-07-10). Verification chain:
+  docs/PROVENANCE.md.
 title: "horizon-is-real: the philosophical thread of the entropy program"
 type: software
 authors:
@@ -28,9 +28,11 @@ preferred-citation:
       affiliation: The Temple of Two
   year: 2026
   month: 7
+  doi: 10.5281/zenodo.21288848
   notes: >-
     Deposited in the entropy-as-tunable-equilibrium repository
-    (v4/paper/, commit 97d7725; PDF SHA-256 1a7d3916...). Zenodo DOI
-    pending — fill the doi field here on mint. Do not use
+    (v4/paper/, commit 97d7725; PDF SHA-256 1a7d3916...) and published
+    on Zenodo 2026-07-10 (v4-1.0.0, CC-BY-4.0), files md5-verified
+    against the canonical bytes at upload and on readback. Do not use
     10.5281/zenodo.21223845, which is the v3 companion study this
     paper cites as its prior.

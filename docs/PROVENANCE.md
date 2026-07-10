@@ -65,7 +65,12 @@ this paper then mints its own, new DOI). When it mints:
 2. Replace "**DOI: pending**" in `README.md` with the live DOI link.
 3. Add the DOI on the line below.
 
-**DOI: pending.**
+**DOI: [10.5281/zenodo.21288848](https://doi.org/10.5281/zenodo.21288848)**
+— minted 2026-07-10 (v4-1.0.0, CC-BY-4.0; concept DOI
+10.5281/zenodo.21288847). The Zenodo record's description carries the
+canonical PDF SHA-256, and all eight deposited files (pdf, tex, six
+figures) were md5-verified against the canonical bytes at upload and
+again on post-publish readback.
 
 No other file in this repo needs to move. If the deposited PDF is
 rebuilt for any reason before minting, refresh `docs/paper.pdf` /
