@@ -5,20 +5,25 @@
 This repo is the philosophical thread that begins where
 [`entropy-as-tunable-equilibrium`](https://github.com/templetwo/entropy-as-tunable-equilibrium)
 hands off. That project asked one falsifiable question — can entropy
-*drive* a system, or only describe one — and closed it with a
+*drive* a system, or only describe one — and brought it to a
 two-sided result:
 
-1. **There is no motor.** No probability current, no engine, in any
-   version of the built system, under rules committed before the data
-   existed. The null is expensive and it held every time.
+1. **No motor was found.** No probability current, no engine
+   detected, in any version of the built system — a null bounded by a
+   compute-set floor, not a closed door, won under pre-registered
+   rules and kept honest by reporting the one malformed gate that
+   passed silently and correcting it in the open. The null is
+   expensive and it held every honest test.
 2. **The horizon is a real structuring principle.** Turning the
    foresight knob τ reorganizes where the system comes to rest, with
    nothing pushing it there. The shape of what *could* happen
    conditions what *is*, at equilibrium.
 
-The computation walked that question to the edge of physics and
-stopped — honestly, at the point where it could no longer distinguish
-a fact about entropy from a fact about what it had built. This repo
+The computation walked that question to the edge of physics and set
+it down — honestly, at the point where it could no longer distinguish
+a fact about entropy from a fact about what it had built. The
+instrument keeps tightening its latest bound (the registered v4.4
+sweep); the conceptual payload has already been handed off. This repo
 picks up from there.
 
 ## What's here
@@ -32,7 +37,14 @@ picks up from there.
   — the v4 manuscript this thread is tethered to: *Short-Horizon
   Kinetics of Causal-Entropic Forcing: A Pre-Registered Signature,
   Audited and Dissolved by Matched-Estimator Control* (Anthony J.
-  Vasquez Sr., The Temple of Two, July 2026).
+  Vasquez Sr., The Temple of Two, July 9, 2026). This is the final
+  pre-deposit build, byte-identical to the canonical copy in the
+  computational repo (`v4/paper/` at commit `97d7725`); the hash
+  table and full verification chain live in
+  [`docs/PROVENANCE.md`](docs/PROVENANCE.md). **DOI: pending** — the
+  Zenodo deposit is in sequence, and when it mints, the DOI lands
+  here, in [`CITATION.cff`](CITATION.cff), and in `PROVENANCE.md`,
+  and nothing else in this repo needs to move.
 - [`practice/`](practice/) — a printable, coin-randomized card
   instrument for tracking horizon effects in ordinary life, the
   first-person anchor for Cluster D (the normative echo).

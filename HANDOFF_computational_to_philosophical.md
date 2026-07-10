@@ -1,7 +1,7 @@
 # The Horizon Is Real, the Motor Is Not
 ### A structured handoff from the computational program to the philosophical thread
 
-*Companion to the v4 manuscript (`docs/paper/paper.tex`) and the program README. This document does one job: it states what the computation settled, marks exactly where computation runs out of room, and hands the remainder to philosophy without letting it float free of the instrument.*
+*Companion to the v4 manuscript (`docs/paper.tex`) and the program README. This document does one job: it states what the computation settled, marks exactly where computation runs out of room, and hands the remainder to philosophy without letting it float free of the instrument.*
 
 ---
 
@@ -23,12 +23,12 @@ This is not one experiment's verdict. It is the fixed point the whole arc conver
 - **Phase 0 / Arm B** — the knob is real and not subtle: the engine surface tilts and migrates as τ grows while the control stays flat. Something genuine happens when you change the horizon.
 - **Arm C** — the make-or-break static test (τ\* tracking channel length) **failed**, for a principled reason: steady-state occupancy is blind to path lengths, which live only in kinetics.
 - **v2 / v3** — kinetics *does* carry the corridor signature occupancy misses — but the engine shows **zero probability current**, and the τ-dial turns out to be equilibrium relaxation in a τ-tunable effective potential. Real dial, no motor.
-- **v4.0–v4.3** — the last frontier, a genuinely non-conservative force with curl by construction. A kinetic signature appeared, was audited, and **dissolved** into finite-sample estimator roughness. The direct engine test came back a **bounded null**. Every apparent positive resolved to the estimator or equilibrium side.
+- **v4.0–v4.3** — the last frontier. A kinetic signature appeared in the *implementation* of the scalar-gradient force — a force conservative by construction — was audited, and **dissolved** into finite-sample estimator roughness. The genuinely non-conservative extension, per-coordinate horizons with curl by construction, was then tested directly and came back a **bounded null**. Every apparent positive resolved to the estimator or equilibrium side.
 - **The last survivor** — a small matched-τ occupancy shift held on until a dedicated detailed-balance look placed it too: real and distributed, but **carrying no current**. An equilibrium difference, not an engine.
 
 **The pattern closes without exception.** In this program, every "yes" has turned into "that was the ruler flexing, or the system settling into a differently-shaped rest — not a motor doing work."
 
-And the intensity was not a detour from that finding. It is the reason the finding can be trusted. You do not get to say *no motor* unless you hunted the motor with everything you had, honestly, under rules committed before the data existed, and came up empty every time. The null is expensive on purpose. That is what gives it weight.
+And the intensity was not a detour from that finding. It is the reason the finding can be trusted. You do not get to say *no motor* unless you hunted the motor with everything you had, honestly, under rules committed before the data existed — and corrected in the open when one of those rules proved malformed, which happened once and is reported in the paper as a first-class result — and came up empty every time the instrument could genuinely ask. The null is expensive on purpose. That is what gives it weight.
 
 ---
 
@@ -46,7 +46,7 @@ It cannot say:
 
 Digital space closes the **specific** question you posed and hands off the **general** one. This is not the work failing. It is the work walking the question all the way to the edge of physics and setting it down where philosophy picks it up.
 
-A corollary that keeps the handoff clean: the remaining computational task (v4.4 — widening the horizon split, raising the drive amplitude) **tightens the floor**. It does not change the *character* of the answer. The character is settled. If v4.4 finds nothing, the bound hardens; if it finds something, it will be a signal in a world we still built. Either way, the conceptual weight has already shifted off the instrument.
+A corollary that keeps the handoff clean: the remaining computational work (v4.4 — the registered horizon sweep, widening the split until a predicted current would clear the detection floor threefold, plus a closed-stationary measurement of current and detailed balance) **tests the bound**. If v4.4 finds nothing, the floor hardens. If it finds something, that changes the computational answer — a motor in the built system — and this thread updates with it; even then it would be a signal in a world we still built, so the construction-limit question (Cluster C) survives either branch. Rail 4 applies to us here: *the character is settled* would be a wager stated as fact, so label it — the **bet** is that the bound hardens. What has already shifted off the instrument, on either branch, is the conceptual payload: the horizon's reality does not wait on v4.4.
 
 ---
 
@@ -95,8 +95,8 @@ Structured so they can be picked up directly in the other thread.
 ## 5. The division of labor going forward
 
 **Stays computational (the instrument):**
-- v4.4 — the last bound on the engine current.
-- The manuscript — `docs/paper/paper.tex`, the v4.0–v4.3 arc, now current through the occupancy resolution.
+- v4.4 — the registered horizon sweep and closed-stationary test, the next bound on the engine current.
+- The manuscript — `docs/paper.tex`, the v4.0–v4.3 arc, now current through the occupancy resolution.
 - Reproducibility and provenance — the hash-anchored, byte-verified record.
 
 **Handed to philosophy (the idea):**

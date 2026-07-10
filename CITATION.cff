@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: >-
+  If you use or discuss this thread, cite the v4 manuscript it is
+  tethered to (see preferred-citation). Its Zenodo DOI is pending —
+  the deposit is in sequence — and this file gains the doi field the
+  day it mints. Verification chain: docs/PROVENANCE.md.
+title: "horizon-is-real: the philosophical thread of the entropy program"
+type: software
+authors:
+  - family-names: Vasquez
+    given-names: Anthony J.
+    name-suffix: Sr.
+    affiliation: The Temple of Two
+repository-code: "https://github.com/templetwo/horizon-is-real"
+keywords:
+  - causal-entropic force
+  - equilibrium
+  - horizon
+  - philosophy of physics
+  - anticipation
+preferred-citation:
+  type: article
+  title: "Short-Horizon Kinetics of Causal-Entropic Forcing: A Pre-Registered Signature, Audited and Dissolved by Matched-Estimator Control"
+  authors:
+    - family-names: Vasquez
+      given-names: Anthony J.
+      name-suffix: Sr.
+      affiliation: The Temple of Two
+  year: 2026
+  month: 7
+  notes: >-
+    Deposited in the entropy-as-tunable-equilibrium repository
+    (v4/paper/, commit 97d7725; PDF SHA-256 1a7d3916...). Zenodo DOI
+    pending — fill the doi field here on mint. Do not use
+    10.5281/zenodo.21223845, which is the v3 companion study this
+    paper cites as its prior.

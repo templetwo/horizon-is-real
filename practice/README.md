@@ -15,9 +15,11 @@ horizon length with how much the event already mattered — you tend
 to pick long horizons for things that feel bigger. It also asked
 "did the horizon seem to matter?" per event, a retrospective
 self-report of perceived causality, primed by a "what am I hoping to
-notice" field filled in *before* the outcome. Both are exactly the
-kind of estimator-roughness problem the v4 campaign spent its
-rigor ruling out, just in a human-subject form.
+notice" field filled in *before* the outcome. Both are cousins of the
+artifact class the v4 campaign spent its rigor ruling out — effects
+manufactured by how you measure rather than by the thing measured —
+translated into human-subject form: there it was finite-sample
+estimator roughness; here it is self-selection and primed self-report.
 
 This version fixes both:
 
