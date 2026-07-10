@@ -28,6 +28,12 @@ picks up from there.
 
 ## What's here
 
+- [`00_FROM_ENGINE_TO_HORIZON.md`](00_FROM_ENGINE_TO_HORIZON.md)
+  — the bridge document (fifth pass; review closed at the keyboard,
+  10 July 2026): what the computation settled, the Thesis Ladder of
+  claim classes, the seven senses of "real," and the hinge this
+  thread walks through. Cross-seat decision trail and insertion
+  record under [`docs/bridge/`](docs/bridge/).
 - [`HANDOFF_computational_to_philosophical.md`](HANDOFF_computational_to_philosophical.md)
   — the structured handoff document: what the computation settled,
   where it runs out of room, and the four question clusters passed
@@ -47,7 +53,9 @@ picks up from there.
   identical to this repo's `docs/paper.pdf` (see `PROVENANCE.md`).
 - [`practice/`](practice/) — a printable, coin-randomized card
   instrument for tracking horizon effects in ordinary life, the
-  first-person anchor for Cluster D (the normative echo).
+  first-person anchor for Cluster D (the normative echo). The v1
+  protocol and its conditional register live in
+  [`practice/FIELD_PROTOCOL.md`](practice/FIELD_PROTOCOL.md).
 
 ## The rails
 
