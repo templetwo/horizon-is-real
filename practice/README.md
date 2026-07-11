@@ -3,6 +3,12 @@
 Instruments for tracking the horizon effect in ordinary life, at a
 scale a single person can actually run without a lab.
 
+Two kinds of record live here, kept deliberately separate:
+[`field_reports/`](field_reports/) — spontaneous first-person accounts,
+verbatim, phenomenological class; and the coin's randomized captures
+(protocol in [`FIELD_PROTOCOL.md`](FIELD_PROTOCOL.md)). Feelings and
+assigned-condition data never pool.
+
 ## `horizon-cards.html`
 
 A printable, cuttable card set — one reference card and six event
