@@ -10,6 +10,7 @@ authors:
   - family-names: Vasquez
     given-names: Anthony J.
     name-suffix: Sr.
+    orcid: "https://orcid.org/0009-0000-6440-1506"
     affiliation: The Temple of Two
 repository-code: "https://github.com/templetwo/horizon-is-real"
 keywords:
@@ -25,6 +26,7 @@ preferred-citation:
     - family-names: Vasquez
       given-names: Anthony J.
       name-suffix: Sr.
+      orcid: "https://orcid.org/0009-0000-6440-1506"
       affiliation: The Temple of Two
   year: 2026
   month: 7
